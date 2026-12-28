@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "es2020",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "noEmit": true,
+    "skipLibCheck": false
+  },
+  "files": [
+    "src/Events.ts",
+    "type-tests/event-emitter-node16.ts"
+  ]
+}
